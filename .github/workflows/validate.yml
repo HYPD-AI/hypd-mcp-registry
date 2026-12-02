@@ -1,0 +1,18 @@
+name: validate
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: JSON syntax
+        run: jq empty server.json
+      - name: Required fields
+        run: |
+          for k in .name .version .description .repository.url '.remotes[0].url'; do
+            v=$(jq -r "$k // empty" server.json); [ -n "$v" ] || { echo "::error::missing $k"; exit 1; }
+          done
