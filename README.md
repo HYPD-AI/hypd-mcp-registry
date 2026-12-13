@@ -60,12 +60,6 @@ A HYPD account. Sign up at [app.hypd.ai](https://app.hypd.ai) and connect at lea
 
 **Company:** [Website](https://www.hypd.ai) · [Privacy Policy](https://www.hypd.ai/privacy) · [Terms](https://www.hypd.ai/terms)
 
-## Publishing a new version (HYPD team)
-
-1. Bump `version` in `server.json` (the registry rejects a version it already has) and merge to `main`.
-2. Go to **Actions** > **Publish to MCP Registry** > **Run workflow**. It publishes through GitHub OIDC as this repo, so no personal token is needed.
-3. Check the result: `curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.HYPD-AI/ads"`
-
 ## License
 
 MIT. See [LICENSE](./LICENSE).
