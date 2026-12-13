@@ -2,7 +2,7 @@
 
 This repo holds `server.json`, HYPD's entry in the [Official MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.HYPD-AI/ads`. The GitHub MCP Registry (github.com/mcp) lists servers from the official registry.
 
-The server itself is remote: `https://mcp.hypd.ai/mcp` (streamable HTTP, OAuth 2 with PKCE). Nothing here runs locally.
+The server itself is remote: `https://mcp.hypd.ai/mcp/latest` (streamable HTTP, OAuth 2 with PKCE). Nothing here runs locally.
 
 ## Publish a new version
 

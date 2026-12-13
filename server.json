@@ -12,7 +12,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.hypd.ai/mcp"
+      "url": "https://mcp.hypd.ai/mcp/latest"
     }
   ],
   "_meta": {
